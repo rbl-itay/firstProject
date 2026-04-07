@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/itayarbel/My_things/AI/claude-code-course/**)",
+      "Bash(npm create:*)",
+      "Bash(gh repo:*)",
+      "Bash(git checkout:*)",
+      "Bash(git push:*)",
+      "Bash(git -C /Users/itayarbel/My_things/AI/claude-code-course/firstProject status)",
+      "Bash(git submodule:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
